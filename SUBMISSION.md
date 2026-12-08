@@ -27,7 +27,7 @@ An agent-ready radar that turns CoinGecko's Solana-ecosystem data into ranked, e
 
 ## Links (fill at submission)
 - GitHub repo: <PUBLIC_GITHUB_URL>
-- Demo video (≤3 min): <VIDEO_URL>
+- Demo video (≤3 min): https://youtu.be/jnhQ3wJIjEQ
 - Live demo (optional): <DEPLOYED_URL or "run locally: node src/server.mjs">
 - Team X: https://x.com/DRamahdani79071
 
