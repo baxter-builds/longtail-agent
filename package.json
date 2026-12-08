@@ -1,0 +1,1 @@
+{"description":"Solana long-tail token intelligence for AI agents, powered by CoinGecko","engines":{"node":">=20"},"license":"MIT","name":"longtail-agent","scripts":{"query":"node src/query.mjs","snapshot":"node src/pipeline.mjs","start":"node src/server.mjs"},"type":"module","version":"1.0.0"}

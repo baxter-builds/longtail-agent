@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LongTail Agent — Solana Token Intelligence for AI Agents</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <div class="logo">◉</div>
+    <div>
+      <h1>LongTail Agent</h1>
+      <p>Solana long-tail token intelligence, built for AI agents · powered by CoinGecko</p>
+    </div>
+  </div>
+  <div class="headstats" id="headstats"></div>
+</header>
+
+<section class="brief card">
+  <div class="cardtitle">Agent market brief <span class="live" id="genat"></span></div>
+  <p id="brief">Loading…</p>
+</section>
+
+<main>
+  <section class="card radar">
+    <div class="cardtitle">Long-tail radar <span class="sub">ranked by LongTail score · click a row for the full brief</span></div>
+    <div class="tablewrap">
+      <table id="radar">
+        <thead><tr>
+          <th>#</th><th>Token</th><th>Score</th><th>Price</th><th>1h</th><th>24h</th><th>7d</th>
+          <th>Market cap</th><th>Vol 24h</th><th>Turnover</th><th>7d spark</th><th>Risk</th>
+        </tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <aside>
+    <section class="card detail" id="detail">
+      <div class="cardtitle">Token brief</div>
+      <p class="muted">Select a token on the radar.</p>
+    </section>
+
+    <section class="card">
+      <div class="cardtitle">Solana category rotation <span class="sub">24h mcap change</span></div>
+      <div id="rotation"></div>
+    </section>
+
+    <section class="card">
+      <div class="cardtitle">Agent query console</div>
+      <div class="chips">
+        <button data-q="find long-tail solana tokens with rising volume and healthy liquidity">Rising + liquid</button>
+        <button data-q="top 5 safest small tokens under $50m">Safest under $50M</button>
+        <button data-q="best long-tail tokens">Best overall</button>
+        <button data-q="hot momentum tokens">Hot momentum</button>
+      </div>
+      <div class="qrow">
+        <input id="q" type="text" placeholder="Ask the agent… e.g. top 5 safest small tokens under $50m">
+        <button id="ask">Ask</button>
+      </div>
+      <div id="qout" class="qout"><p class="muted">Answers come from the same engine agents call via <code>GET /api/query</code>.</p></div>
+    </section>
+
+    <section class="card">
+      <div class="cardtitle">MCP-style tools</div>
+      <div id="tools"></div>
+    </section>
+  </aside>
+</main>
+
+<footer>
+  LongTail Agent · CoinGecko API × Superteam Long Tail Hackathon · Data: CoinGecko Solana-ecosystem markets ·
+  Scores blend momentum, liquidity health, long-tail size and trend alignment. Not financial advice.
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
