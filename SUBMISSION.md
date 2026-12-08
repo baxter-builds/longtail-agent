@@ -26,14 +26,14 @@ An agent-ready radar that turns CoinGecko's Solana-ecosystem data into ranked, e
 **Built during the hackathon window** (Dec 1–15, 2026), all original code, zero dependencies, Node ≥ 20.
 
 ## Links (fill at submission)
-- GitHub repo: <PUBLIC_GITHUB_URL>
+- GitHub repo: https://github.com/baxter-builds/longtail-agent
 - Demo video (≤3 min): https://youtu.be/jnhQ3wJIjEQ
 - Live demo (optional): <DEPLOYED_URL or "run locally: node src/server.mjs">
 - Team X: https://x.com/DRamahdani79071
 
 ## How judges can verify in 60 seconds
 ```bash
-git clone <PUBLIC_GITHUB_URL> && cd longtail-agent
+git clone https://github.com/baxter-builds/longtail-agent && cd longtail-agent
 node src/server.mjs
 # open http://localhost:4173 — radar, briefs, query console
 node src/query.mjs 'top 5 safest small tokens under $50m'
